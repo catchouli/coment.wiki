@@ -1,4 +1,4 @@
-<h2>Class Reference</h2>
+<h2>Header</h2>
 ```c++
 #include <coment/World.h>
 ```
