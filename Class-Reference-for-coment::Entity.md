@@ -1,1 +1,18 @@
-blank
+<h2>Header</h2>
+```c++
+#include <coment/Entity.h>
+```
+```c++
+class Entity;
+```
+Entity is an integral type which stores the ID of an entity and allows you to compare entities to see if they have the same ID. The EntityInfo type is a subclass of this which is stored internally and contains extra information about the entity. 
+<h2>Example</h2>
+```c++
+coment::Entity entity = world.createEntity();
+```
+<h2>Public Functions</h2>
+template parameters | prototype | description
+--- | --- | ---
+ | EntityId getId() | Returns the non-unique ID of the entity (they're reused)
+ | bool operator==(const Entity& other) const | Returns true if two entities are the same entity
+ | bool operator==(const Entity& other) const | Returns true if two entities aren't the same entity
