@@ -17,7 +17,7 @@ template parameters | prototype | description
  | ~World() | Destructor. Cleans up all memory allocated by the engine
 template \<typename T\> | T* [[addManager|coment::World::addManager()]](T& manager) | Add a manager of type T (only one manager of each type can exist in the engine at once)
 template \<typename T\> | void [[getManager|coment::World::getManager()]]() | Retrieves a manager from the [[ManagerManager|coment::ManagerManager]]
- | Entity | [[createEntity|coment::World::createEntity()]](); Creates a new entity in the [[EntityManager|coment::EntityManager]]
+ | Entity | [[createEntity|coment::World::createEntity()]]() | Creates a new entity in the [[EntityManager|coment::EntityManager]]
 template \<typename T\> | T* [[addComponent|coment::World::addComponent]](Entity e) | Creates a component of type T, adds it to the entity and returns a pointer to it
 template \<typename T\> | T* [[addSystem|coment::World::addSystem]](T& system) | Adds a system to the World (one one system of each type can exist in the engine at once)
 template \<typename T\> | T* [[getSystem|coment::World::getSystem]]() | Retrieves a system from the [[SystemManager|coment::SystemManager]]
