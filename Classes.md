@@ -3,22 +3,20 @@ For a quick usage guide for the main features of coment, see [[Usage]].
 <h2>Classes</h2>
 - Coment
     - [[World|Class Reference for coment::World]]
-    - [[Entity|coment::Entity]]
-        - [[EntityInfo|coment::EntityInfo]]
-    - [[Component|coment::Component]]
+    - [[Entity|Class Reference for coment::Entity]]
+        - [[EntityInfo|Class Reference for coment::EntityInfo]]
+    - [[Component|Class Reference for coment::Component]]
     - Systems
-        - [[EntitySystem|coment::EntitySystem]]
-            - [[EntityProcessingSystem|coment::EntityProcessingSystem]
+        - [[EntitySystem|Class Reference for coment::EntitySystem]]
+            - [[EntityProcessingSystem|Class Reference for coment::EntityProcessingSystem]
     - Managers
-        - [[Manager|coment::Manager]]
-            - [[EntityManager|coment::EntityManager]]
-            - [[ComponentManager|coment::ComponentManager]]
-            - [[SystemManager|coment::SystemManager]]
-            - [[GroupManager|coment::GroupManager]]
-            - [[ManagerManager|coment::ManagerManager]]
-            - [[ComponentTypeManager|coment::ComponentTypeManager]]
+        - [[Manager|Class Reference for coment::Manager]]
+            - [[EntityManager|Class Reference for coment::EntityManager]]
+            - [[ComponentManager|Class Reference for coment::ComponentManager]]
+            - [[SystemManager|Class Reference for coment::SystemManager]]
+            - [[GroupManager|Class Reference for coment::GroupManager]]
+            - [[ManagerManager|Class Reference for coment::ManagerManager]]
+            - [[ComponentTypeManager|Class Reference for coment::ComponentTypeManager]]
     - Utils
-        - [[Bag|coment::Bag]]
-        - [[Biset|coment::Bitset]]
-
-<h2>Functions</h2>
+        - [[Bag|Class Reference for coment::Bag]]
+        - [[Bitset|Class Reference for coment::Bitset]]
