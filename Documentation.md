@@ -17,5 +17,5 @@ For a quick usage guide for the main features of coment, see [[Usage]].
         - [[ManagerManager|coment::ManagerManager]]
         - [[ComponentTypeManager|coment::ComponentTypeManager]]
 - Utils
-        - [[Bag|coment::Bag]]
-        - [[Biset|coment::Bitset]]
+    - [[Bag|coment::Bag]]
+    - [[Biset|coment::Bitset]]
