@@ -2,7 +2,7 @@ For a quick usage guide for the main features of coment, see [[Usage]].
 
 <h2>Classes</h2>
 - Coment
-    - [[World|coment::World]]
+    - [[World|Class Reference for coment::World]]
     - [[Entity|coment::Entity]]
         - [[EntityInfo|coment::EntityInfo]]
     - [[Component|coment::Component]]
