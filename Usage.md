@@ -21,7 +21,7 @@ struct Position : public coment::Component
 {
     float x, y;
 };
-````
+```
 
 The user can then add this to an entity, and then must refresh the entity so that any necessary systems get notified of the changes to which components it has.
 
