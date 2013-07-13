@@ -20,3 +20,5 @@ For a quick usage guide for the main features of coment, see [[Usage]].
     - Utils
         - [[Bag|coment::Bag]]
         - [[Biset|coment::Bitset]]
+
+<h2>Functions</h2>
