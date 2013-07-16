@@ -16,12 +16,12 @@ template parameters | prototype | description
  | World() | Constructor
  | ~World() | Destructor. Cleans up all memory allocated by the engine
 typename T | T* [[addManager|coment::World::addManager()]](T& manager) | Add a manager of type T (only one manager of each type can exist in the engine at once)
-typename T | void [[getManager|coment::World::getManager()]]() | Retrieves a manager from the [[ManagerManager|coment::ManagerManager]]
- | Entity [[createEntity|coment::World::createEntity()]]() | Creates a new entity in the [[EntityManager|coment::EntityManager]]
-typename T | T* [[addComponent|coment::World::addComponent]](Entity e) | Creates a component of type T, adds it to the entity and returns a pointer to it
+typename T | void [[getManager|coment::World::getManager()]]() | Retrieves a manager
+ | Entity [[createEntity|coment::World::createEntity()]]() | Creates a new entity
+typename T | T* [[addComponent|coment::World::addComponent]](Entity e) | Creates a component of type T, adds it to the entity and returns a pointer to it (Warning: this pointer may not be valid after this update, or after adding an entity)
 typename T | T* [[addSystem|coment::World::addSystem]](T& system) | Adds a system to the World (one one system of each type can exist in the engine at once)
-typename T | T* [[getSystem|coment::World::getSystem]]() | Retrieves a system from the [[SystemManager|coment::SystemManager]]
-typename T | T* [[getComponent|coment::World::getComponent]](Entity e) | Retrieve an entity's component from the [[ComponentManager|coment::ComponentManager]]
+typename T | T* [[getSystem|coment::World::getSystem]]() | Retrieves a system
+typename T | T* [[getComponent|coment::World::getComponent]](Entity e) | Retrieve an entity's component (Warning: this pointer may not be valid after this update, or after adding an entity)
 typename T | void [[removeComponent|coment::World::removeComponent]](Entity e) | Remove a component from an entity
  | void [[removeComponents|coment::World::removeComponents]](Entity e) | Remove all components from an entity
  | void [[loopStart|coment::World::loopStart]]() | Must be called at the start of each game loop to update refreshed and deleted entities
