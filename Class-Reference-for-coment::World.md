@@ -5,7 +5,7 @@
 ```c++
 class World;
 ```
-World is the central class of coment. It must be created in order to use the engine, and ties together all the systems, components, entities and managers.
+World is the central class of coment. It must be created in order to use the engine, and ties together all the systems, components, entities and managers. All of the main user functions of coment are available through World.
 <h2>Example</h2>
 ```c++
 coment::World world;
