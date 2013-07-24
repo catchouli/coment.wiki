@@ -8,4 +8,4 @@ These are the only classes that should be required to use the library. Access to
     - [[Component|Class Reference for coment::Component]]
     - Systems
         - [[EntitySystem|Class Reference for coment::EntitySystem]]
-            - [[EntityProcessingSystem|Class Reference for coment::EntityProcessingSystem]
+            - [[EntityProcessingSystem|Class Reference for coment::EntityProcessingSystem]]
