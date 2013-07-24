@@ -9,6 +9,7 @@ These are the only classes that should be required to use the library. Access to
     - Systems
         - [[EntitySystem|Class Reference for coment::EntitySystem]]
             - [[EntityProcessingSystem|Class Reference for coment::EntityProcessingSystem]
+
 <h2>Internal classes</h2>
 - Coment
     - [[World|Class Reference for coment::World]]
