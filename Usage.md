@@ -17,7 +17,7 @@ In order to attribute properties to an entity, a Component must be created. Comp
 ```
 The user can then add this to an entity, and then next update the entity will be refreshed so that any necessary systems get notified of the changes to which components it has.
 ```c++
-Position* position = world.addComponent&lt;Position&gt;(entity);
+Position* position = world.addComponent\<Position\>(entity);
 position-&gt;x = 50;
 position-&gt;y = 50;
 ```
