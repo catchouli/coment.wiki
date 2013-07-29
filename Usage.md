@@ -1,4 +1,3 @@
-<h1>Usage</h1>
 The sample program available in the project on Github is a simple but inclusive demonstration of the features and usage of coment. The following is a tour of key features and usage.
 
 The World is an object through which you can access the entirety of the entity system. This should usually be created once in your program and then reused, as one cannot share entities or systems between worlds.
