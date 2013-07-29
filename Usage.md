@@ -29,7 +29,7 @@ Position* position = world.getComponent<Position>(entity);
 ```
 You should be careful to make sure that the entity has not been deleted since you obtained it, though, as the system will throw an exception if you try to modify a dead entity. You can check if an entity is still alive by calling World::isAlive(Entity). If you really need to modify an entity's components, it should probably be inside a system.
 
-In order to manipulate components, one should use systems. Systems are logic classes which contain a list of components which decide what entities it should manage. A system will process only entities with all of the components in this list. There are a number of virtual functions that can be overridden (registered, initialise, begin, end, process, processEntities.) See [[EntitySystem|Class reference for coment::EntitySystem]] for more details. An example of a system:
+In order to manipulate components, one should use systems. Systems are logic classes which contain a list of components which decide what entities it should manage. A system will process only entities with all of the components in this list. There are a number of virtual functions that can be overridden (registered, initialise, begin, end, added, removed, process, processEntities.) See [[EntitySystem|Class reference for coment::EntitySystem]] for more details. An example of a system:
 ```c++
 class MovementSystem
     : public coment::EntityProcessingSystem
