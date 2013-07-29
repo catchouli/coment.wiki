@@ -15,15 +15,15 @@ template parameters | prototype | description
 --- | --- | ---
  | World() | Constructor
  | ~World() | Destructor. Cleans up all memory allocated by the engine
-typename T | T* [[addManager|coment::World::addManager()]](T& manager) | Add a manager of type T (only one manager of each type can exist in the engine at once)
+typename T | T* [[registerManager|coment::World::registerManager()]](T& manager) | Register manager of type T (only one manager of each type can exist in the engine at once)
 typename T | void [[getManager|coment::World::getManager()]]() | Retrieves a manager
  | Entity [[createEntity|coment::World::createEntity()]]() | Creates a new entity
 typename T | T* [[addComponent|coment::World::addComponent]](Entity e) | Creates a component of type T, adds it to the entity and returns a pointer to it (Warning: this pointer may not be valid after this update, or after adding an entity)
-typename T | T* [[addSystem|coment::World::addSystem]](T& system) | Adds a system to the World (one one system of each type can exist in the engine at once)
-typename T | T* [[getSystem|coment::World::getSystem]]() | Retrieves a system
 typename T | T* [[getComponent|coment::World::getComponent]](Entity e) | Retrieve an entity's component (Warning: this pointer may not be valid after this update, or after adding an entity)
 typename T | void [[removeComponent|coment::World::removeComponent]](Entity e) | Remove a component from an entity
  | void [[removeComponents|coment::World::removeComponents]](Entity e) | Remove all components from an entity
+typename T | T* [[registerSystem|coment::World::registerSystem]](T& system) | Register a system to the World (one one system of each type can exist in the engine at once)
+typename T | T* [[getSystem|coment::World::getSystem]]() | Retrieves a system
  | void [[loopStart|coment::World::loopStart]]() | Must be called at the start of each game loop to update refreshed and deleted entities
  | void [[setDelta|coment::World::setDelta]]() | Sets the time delta for this update (so your systems know how much time has elapsed)
  | void [[getDelta|coment::World::getDelta]]() | Gets the time delta for this update
