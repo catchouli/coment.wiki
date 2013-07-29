@@ -7,12 +7,14 @@ coment::World world;
 ```
 Next, we have entities. Entities are instances within the world, and do not have any data or code directly associated with them, being represented simply by IDs. As they are simply IDs, entities are generally passed by value. Entities cannot be created directly, and should be created through the world:
 ```c++
-coment::Entity e = _world-&gt;createEntity();```
+coment::Entity e = _world-&gt;createEntity();
+```
 In order to attribute properties to an entity, a Component must be created. Components should generally be storage structs or classes with no associated logic beyond construction. Component classes are usually declared by inheriting from the comment::Component class, but this is not necessary so any type can be used. Once seen by the library, this type will be tracked automatically. For example:
 ```c++struct Position : public coment::Component
 {
     float x, y;
-};```
+};
+```
 The user can then add this to an entity, and then next update the entity will be refreshed so that any necessary systems get notified of the changes to which components it has.
 ```c++
 Position* position = world.addComponent&lt;Position&gt;(entity);
