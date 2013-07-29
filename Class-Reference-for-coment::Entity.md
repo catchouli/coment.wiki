@@ -5,7 +5,9 @@
 ```c++
 class Entity;
 ```
-Entity is an integral type which stores the ID of an entity and allows you to compare entities to see if they have the same ID. The EntityInfo type is a subclass of this which is stored internally and contains extra information about the entity. 
+Entity is an integral type which stores the ID of an entity and allows you to compare entities to see if they have the same ID.
+
+Most entity functions are available in coment::World, but may be added to this class at some point.
 <h2>Example</h2>
 ```c++
 coment::Entity entity = world.createEntity();
@@ -14,5 +16,6 @@ coment::Entity entity = world.createEntity();
 template parameters | prototype | description
 --- | --- | ---
  | EntityId getId() | Returns the non-unique ID of the entity (they're reused)
+ | EntityId getUniqueId() | Returns the unique ID of the entity
  | bool operator==(const Entity& other) const | Returns true if two entities are the same entity
  | bool operator==(const Entity& other) const | Returns true if two entities aren't the same entity
