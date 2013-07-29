@@ -19,14 +19,14 @@ struct Position : public coment::Component
 The user can then add this to an entity, and then next update the entity will be refreshed so that any necessary systems get notified of the changes to which components it has.
 ```c++
 Position* position = world.addComponent\<Position\>(entity);
-position-&gt;x = 50;
-position-&gt;y = 50;
+position-\>x = 50;
+position-\>y = 50;
 ```
 Note that pointers to components may become invalidated when an entity is added, as their memory may be reallocated to make space for new entities. This is due to the fact that components are all stored in contiguous memory to improve cache hits, as well as making accessing a component from an entity an O(1) operation (hopefully.) I'm thinking of solving this problem in the future by replacing component pointers with smart pointers, but this is not currently a priority.
 
 Instead, entities can be stored. The component can then be retrieved by:
 ```c++
-Position* position = world.getComponent&lt;Position&gt;(entity);
+Position* position = world.getComponent\<Position\>(entity);
 ```
 You should be careful to make sure that the entity has not been deleted since you obtained it, though, as the system will throw an exception if you try to modify a dead entity. You can check if an entity is still alive by calling World::isAlive(Entity). If you really need to modify an entity's components, it should probably be inside a system.
 
@@ -38,17 +38,17 @@ class MovementSystem
 public:
     void onRegistered()
     {
-        registerComponent&lt;Position&gt;();
-        registerComponent&lt;Velocity&gt;();
+        registerComponent\<Position\>();
+        registerComponent\<Velocity\();
     }
 
     void process(coment::Entity e)
     {
-        Position* position = _world-&gt;getComponent&lt;Position&gt;(e);
-        Velocity* velocity = _world-&gt;getComponent&lt;Velocity&gt;(e);
+        Position* position = _world-\>getComponent\<Position\>(e);
+        Velocity* velocity = _world-\>getComponent\<Velocity\>(e);
 
-        position-&gt;x += velocity-&gt;x * _world-&gt;getDelta();
-        position-&gt;y += velocity-&gt;y * _world-&gt;getDelta();
+        position-\>x += velocity-\>x * _world-\>getDelta();
+        position-\>y += velocity-\>y * _world-\>getDelta();
     }
 };
 ```
@@ -86,5 +86,5 @@ world.addManager(resourceManager);
 ```
 And then access it again from the world by:
 ```c++
-ResourceManager* rm = world.getManager&lt;ResourceManager&gt;();
+ResourceManager* rm = world.getManager\<ResourceManager\>();
 ```
