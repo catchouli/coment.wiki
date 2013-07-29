@@ -62,7 +62,7 @@ template parameters | prototype | description
 --- | --- | ---
  | void [[addGroup|coment::World::addGroup]](const Entity& e, std::string group) | Add a group to an entity
  | void [[removeGroup|coment::World::removeGroup]](const Entity& e, std::string group) | Remove a group from an entity
- | const std::vector<std::string>& [[getGroups|coment::World::getGroups]](const Entity& e) | Get the groups of an entity
+ | const std::vector\<std::string\>& [[getGroups|coment::World::getGroups]](const Entity& e) | Get the groups of an entity
  | const std::vector<Entity>& [[getEntitiesByGroup|coment::World::getEntitiesByGroup]](std::string group) | Get the entities in a group
 
 <h3>Variable functions</h3>
